@@ -39,6 +39,17 @@
 | **Data Engineering** | Scraping & ingestion pipelines, ETL, analytics dashboards, scheduled jobs |
 | **Product Engineering** | FastAPI backends, Next.js web apps, Flutter & native mobile apps, Docker deployments |
 
+### 🚀 Featured project
+
+<a href="https://github.com/ilkerdevai/ragtriage"><img src="https://raw.githubusercontent.com/ilkerdevai/ragtriage/main/docs/assets/social-preview.png" alt="ragtriage: find out why your RAG pipeline answered wrong" width="640"></a>
+
+**[ragtriage](https://github.com/ilkerdevai/ragtriage)**: find out *why* your RAG pipeline answered wrong. Every bad answer is traced to ingestion, chunking, retrieval, ranking or generation, with the fix.
+Use it as a CLI, Python library, HTTP API, GitHub Action, MCP server or Claude skill.
+
+<a href="https://github.com/ilkerdevai/ragtriage"><img src="https://img.shields.io/github/stars/ilkerdevai/ragtriage?style=flat-square&label=stars&color=f97316" alt="GitHub stars"></a>
+<img src="https://img.shields.io/badge/python-3.10%2B-3776AB?style=flat-square" alt="Python 3.10+">
+<img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="MIT license">
+
 ### 📦 What you'll find here
 
 Open-source **AI tools, templates and products** — RAG starters, agent utilities, ML experiments and apps built on top of them.
