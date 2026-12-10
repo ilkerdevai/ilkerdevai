@@ -53,6 +53,7 @@ New repos land regularly. If something helps you, a ⭐ is the best way to say t
 ### 🤝 Let's connect
 
 Open to collaboration on AI, RAG and ML products.
-<!-- Add links here: LinkedIn / website / X -->
+
+<a href="https://www.linkedin.com/in/ilkrcelebi"><img src="https://img.shields.io/badge/LinkedIn-ilkrcelebi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
 <p align="center"><i>⭐ Star the repos you find useful · 👀 Follow for new releases</i></p>
