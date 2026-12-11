@@ -39,7 +39,7 @@
 | **Data Engineering** | Scraping & ingestion pipelines, ETL, analytics dashboards, scheduled jobs |
 | **Product Engineering** | FastAPI backends, Next.js web apps, Flutter & native mobile apps, Docker deployments |
 
-### 🚀 Featured project
+### 🚀 Featured projects
 
 <a href="https://github.com/ilkerdevai/ragtriage"><img src="https://raw.githubusercontent.com/ilkerdevai/ragtriage/main/docs/assets/social-preview.png" alt="ragtriage: find out why your RAG pipeline answered wrong" width="640"></a>
 
@@ -47,6 +47,19 @@
 Use it as a CLI, Python library, HTTP API, GitHub Action, MCP server or Claude skill.
 
 <a href="https://github.com/ilkerdevai/ragtriage"><img src="https://img.shields.io/github/stars/ilkerdevai/ragtriage?style=flat-square&label=stars&color=f97316" alt="GitHub stars"></a>
+<a href="https://pypi.org/project/ragtriage/"><img src="https://img.shields.io/pypi/v/ragtriage?style=flat-square" alt="PyPI version"></a>
+<img src="https://img.shields.io/badge/python-3.10%2B-3776AB?style=flat-square" alt="Python 3.10+">
+<img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="MIT license">
+
+<br/><br/>
+
+<a href="https://github.com/ilkerdevai/agentmortem"><img src="https://raw.githubusercontent.com/ilkerdevai/agentmortem/main/docs/assets/social-preview.png" alt="agentmortem: post-mortems for AI agent runs" width="640"></a>
+
+**[agentmortem](https://github.com/ilkerdevai/agentmortem)**: post-mortems for AI agent runs. Find out why each run failed (bad tool calls, loops, lost context, ungrounded answers) and what to fix first.
+Reads OpenAI, Anthropic, LangGraph and OpenTelemetry traces. Use it as a CLI, Python library, HTTP API, GitHub Action, MCP server or Claude skill.
+
+<a href="https://github.com/ilkerdevai/agentmortem"><img src="https://img.shields.io/github/stars/ilkerdevai/agentmortem?style=flat-square&label=stars&color=f97316" alt="GitHub stars"></a>
+<a href="https://pypi.org/project/agentmortem/"><img src="https://img.shields.io/pypi/v/agentmortem?style=flat-square" alt="PyPI version"></a>
 <img src="https://img.shields.io/badge/python-3.10%2B-3776AB?style=flat-square" alt="Python 3.10+">
 <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="MIT license">
 
